@@ -24,7 +24,7 @@
 &nbsp;
 [![skills.sh](https://skills.sh/b/p10ns11y/skills)](https://skills.sh/p10ns11y/skills)
 
-[![My 2026 GitHub Wrapped](images/github-wrapped-2026.png)](https://git-wrapped.com/profiles/p10ns11y)
+[![@p10ns11y's GitHub Wrapped 2026](images/github-wrapped-2026.png)](https://git-wrapped.com/2026/p10ns11y)
 
 <br />
 <kbd><a href="#an-inch-at-a-time">story</a></kbd>

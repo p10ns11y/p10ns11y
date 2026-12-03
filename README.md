@@ -44,6 +44,7 @@
 
 - **<abbr title="Elm Model–View–Update">MVU</abbr> in C** — [elomaxz](https://github.com/p10ns11y/elomaxz)
 - **Desktop agent reactor** — [kanithanj.ai](https://github.com/p10ns11y/collab-finder/releases)
+  · [page](https://kingsparrow.space/kanithanj)
 - **Arch Linux + Tamil <abbr title="landscape-season poetic ecology">tinai</abbr> + circadian** — [arch-machine](https://github.com/p10ns11y/arch-machine)
 - **Tamil poetic metre → <abbr title="WebAssembly">WASM</abbr>** — [thepulimaangani](https://github.com/p10ns11y/thepulimaangani)
 
@@ -105,11 +106,13 @@
 
 ## That machine, running
 
-Three clicks — eight more in [Featured](#featured).
+Four clicks — eight more in [Featured](#featured).
 
 - **[kanithanj.ai](https://github.com/p10ns11y/collab-finder/releases)** — installable agent reactor; guards before you step in · <kbd><a href="https://github.com/p10ns11y/collab-finder/releases">releases</a></kbd>
+  · <kbd><a href="https://kingsparrow.space/kanithanj">page</a></kbd>
 - **[devprofile](https://captain.kingsparrow.space/)** — live CV · <kbd><a href="https://captain.kingsparrow.space/qa">/qa</a></kbd> · <kbd><a href="https://captain.kingsparrow.space/articles">/articles</a></kbd> · production /qa is xAI Collections + Grok; local Ollama instead of Grok is slow
 - **[thepulimaangani](https://github.com/p10ns11y/thepulimaangani)** — Tamil prosody in Rust → WASM; ML frozen before classical rules · [live](https://seiyul-alagi.vercel.app/)
+- **[visualizer](https://github.com/p10ns11y/visualizer)** — one screen; the flow graph owns the stage and the mode · <kbd><a href="https://kingsparrow.space/visualizer">page</a></kbd>
 
 ## Connect
 
@@ -137,7 +140,7 @@ Then months of **parent duty**, then the 2026 instances below.
 
 ## Featured
 
-Three open — rest folded. Same three as [running now](#that-machine-running).
+Four open — rest folded.
 
 ### [thepulimaangani](https://github.com/p10ns11y/thepulimaangani) · TS · Rust · <abbr title="WebAssembly">WASM</abbr> · [Live](https://seiyul-alagi.vercel.app/)
 
@@ -145,11 +148,15 @@ ML beliefs frozen *before* classical sketches (metre pattern cards locked 2026-0
 
 ### [kanithanj.ai](https://github.com/p10ns11y/collab-finder/releases) · TS · Rust
 
-Installable Linux agent + **Heading** screen (next act, not a hunt board). **Guards** on fit, cost, rate, CV promote. Apply CV is overlay only; master résumé is never written. Sweden ads load **JobTech JSON**, not cookie-wall HTML. xAI is Evaluate/Prepare only; the key never rides the Tauri wire. <kbd><a href="https://github.com/p10ns11y/collab-finder/releases">Releases</a></kbd>.
+Installable Linux agent + **Heading** screen (next act, not a hunt board). **Guards** on fit, cost, rate, CV promote. Apply CV is overlay only; master résumé is never written. Sweden ads load **JobTech JSON**, not cookie-wall HTML. xAI is Evaluate/Prepare only; the key never rides the Tauri wire. <kbd><a href="https://kingsparrow.space/kanithanj">page</a></kbd> · <kbd><a href="https://github.com/p10ns11y/collab-finder/releases">Releases</a></kbd>.
 
 ### [elomaxz](https://github.com/p10ns11y/elomaxz) · C · [on X](https://x.com/Peramanathan/status/2060627340972151099)
 
 **Elm <abbr title="Model–View–Update">MVU</abbr> in C11:** a tagged message in; a pure `update` returns new state plus commands; the shell runs effects. **[premflow](https://github.com/thecuriousts/premflow)** pulls this library (`FetchContent`) and runs that loop every day: notes, wins, TTY pomo.
+
+### [visualizer](https://github.com/p10ns11y/visualizer) · [Live](https://kingsparrow.space/visualizer)
+
+One screen. The flow graph owns the stage and the mode. Done hands the answers, the design, and the tool choices over to copy or download.
 
 <details>
 <summary>Eight more of that machine</summary>
@@ -190,7 +197,7 @@ One **Predictor** contract (`prompt → text`). <abbr title="Reason + Act + Obse
 
 ## Cooking
 
-- **[ensembly](https://github.com/thecuriousts/ensembly)** — **Game of Peram**: <abbr title="Human-out-of-the-loop">HOOTL</abbr> kernel; you keep **authorization**. life-os is memory; this is the running clone. · <kbd><a href="https://kingsparrow.space">site</a></kbd> · <kbd><a href="https://captain.kingsparrow.space/articles/hitl-hootl">essay</a></kbd> · <kbd><a href="https://github.com/thecuriousts/ensembly/blob/master/docs/scoreboard.md">scoreboard</a></kbd>
+- **[ensembly](https://github.com/thecuriousts/ensembly)** — **Game of Peram**: <abbr title="Human-out-of-the-loop">HOOTL</abbr> kernel; you keep **authorization**. life-os is memory; this is the running clone. · <kbd><a href="https://kingsparrow.space/ensembly">site</a></kbd> · <kbd><a href="https://captain.kingsparrow.space/articles/hitl-hootl">essay</a></kbd> · <kbd><a href="https://github.com/thecuriousts/ensembly/blob/master/docs/scoreboard.md">scoreboard</a></kbd>
 - **[life-os](https://github.com/p10ns11y/life-os)** — notes vault; **process-safety** rule (no live hiring IDs on git). Runtime is ensembly.
 - **[plugins](https://github.com/p10ns11y/plugins)** — Grok marketplace · **mission-map**: PERT-style C estimates + Rust heading diagram; nightly rewrite.
 - **[premflow](https://github.com/thecuriousts/premflow)** — notes, wins, terminal pomodoro on elomaxz. I live in it.
@@ -269,7 +276,7 @@ Uppsala years: room to wander. Pro years: low time budget, honest stubs — not 
 - **[சிரவை பெரமு](https://peramuwin.blogspot.com/)** — Uppsala · ~2012–2021 · Tamil poetry & language craft · [அகலா விளக்கு](https://peramuwin.blogspot.com/2021/04/blog-post_4.html) · [அவனும் அவளும்](https://peramuwin.blogspot.com/2021/04/blog-post.html) · [அடடே அன்பு மழை](https://peramuwin.blogspot.com/2021/03/blog-post_5.html) · [பணியிடை பனிநடை](https://peramuwin.blogspot.com/2021/02/blog-post.html)
 - **[Prem Sathya’s Tea Stall](https://peramanathan.blogspot.com/)** — Uppsala · 2011–2013 · English essays · [Fourier as warrior](https://peramanathan.blogspot.com/2012/11/a-warrior-to-fourier-series.html) · [Vedic binary mult](https://peramanathan.blogspot.com/2012/03/binary-multiplication-can-we-do-it.html) · [constraint programming](https://peramanathan.blogspot.com/2011/09/problem-from-real-world.html) · [ergonomics / RSI](https://peramanathan.blogspot.com/2011/05/ergonomics-and-repetitive-strain.html)
 - **[On The Way](https://prem-ontheway.blogspot.com/)** — Uppsala · 2011 · Photo stops · [Autumn in Uppsala](https://prem-ontheway.blogspot.com/2011/06/autumn-in-uppsala.html) · [Sunnersta Lake](https://prem-ontheway.blogspot.com/2011/05/sunnersta-lake.html) · [Mannargudi Temple](https://prem-ontheway.blogspot.com/2011/05/mannargudi-temple.html)
-- **[kingsparrow.space](https://kingsparrow.space/)** — Pro life · low bandwidth · sparse tech notes (domain may be reused later)
+- **[kingsparrow.space](https://kingsparrow.space/)** — studio home for [Visualizer](https://kingsparrow.space/visualizer), [Kanithanj](https://kingsparrow.space/kanithanj) and [Ensembly](https://kingsparrow.space/ensembly)
 
 </details>
 
